@@ -1,0 +1,20 @@
+:root{
+  --primary: #55215f;
+  --secondary: #7c3a89;
+  --bg: #f9f7fb;
+  --text: #222;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; background:var(--bg); color:var(--text); margin:0;}
+.bg-roxo{background:var(--primary)!important}
+.navbar-brand{font-weight:700}
+.banner{background:linear-gradient(90deg,var(--primary),var(--secondary)); color:white; padding:80px 0; background-size:cover; background-position:center; border-bottom-left-radius:14px; border-bottom-right-radius:14px}
+.container-small{max-width:1100px; margin:0 auto}
+.card-rounded{border-radius:12px}
+.help-btn{position:fixed; right:18px; bottom:18px; width:62px; height:62px; background:var(--secondary); border-radius:50%; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; box-shadow:0 6px 18px rgba(0,0,0,0.15); z-index:2000}
+.footer{background:#fff; border-top:1px solid #eee; padding:28px 0; margin-top:40px}
+.card-img-top{height:180px; object-fit:cover}
+.btn-primary-custom{background:var(--primary); border:none}
+.logo-small{height:38px}
+.header-cta{display:inline-block; margin-top:18px}
+@media (max-width:768px){ .banner{padding:50px 0} .banner h1{font-size:28px} }
